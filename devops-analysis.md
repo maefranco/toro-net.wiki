@@ -62,5 +62,22 @@ Value | $5/mo ($0.007/hr) for 512MB memory, 1 vCPU, 20GB SSD disk, 1TB transfer
 DB style | Can use MongoDB, MySQL
 Storage type | SSD-based; Increase storage from 1GB - 16TB
 
+#### Google App Engine
+
+Metric | Notes
+--- | ---
+Service type |  http
+Ease of use | heavy on command line tool
+Scalability | Scalable; automatically add more capacity as workloads increase; same basic performance scalability as AWS
+Pricing |  Free for 500MB; Charges depending on data size; $.10-$.12 per CPU core hour; $.15-$.18 per GB month of storage; $.11-$.13 per GB outgoing bandwidth; $.09-$.11 per GB incoming bandwidth
+Supported languages |  Python, Java, PHP; Node.js available in the flexible environment
+Storage | Uses Google’s Big Table which is really good for scaling and availability but data export is very limited
+Load balancing | Superior to AWS, handles sudden traffic spikes better
+Security | Automatic security scanning: scans and detects vulnerabilities automatically
+Tools | Works with popular engines and IDEs: Eclipse, Pycharm, Maven, Git, Jenkins
+Deployment | Seems a bit complicated, according to cloud.google.com, there are few steps: 1. Change to the app engine-java-guestbook-multiphase-master/final directory, and invoke Maven; 2. Wait for the upload to complete. When the upload succeeds, you see a message similar to this one; 3. http://[PROJECT-ID].apspot.com
+Usability | Easy to use; allows high-traffic web applications development without managing high-traffic infrastructure
+Migration | An app can be migrated from one cloud to another but with limitation but there is not much information available on that
+
 
 

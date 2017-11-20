@@ -35,5 +35,21 @@ Scalability | Scale and flexibility are bound by the size of budget
 UI / Usability | Really good and simple console
 Deployment | Can use the automated deployment, or roll your own
 
+#### Azure
+Metric | Notes
+--- | ---
+Support | 33,378 stackoverflow questions, 1 conference per year, 100 webinars and podcast per year, holds 9% of the cloud computing market.
+Features | Marketplace has large number of items providing features ranging from virtual machine images, virtual machine extensions, APIs, applications, and Machine Learning services.
+Uptime | 10 issues documented this year, 39.77hrs downtime in 2017
+Value | Running 1VM at 3.5GB RAM and 50GB temp storage is $0.077/hr, $0.055 per write, $0.004 per read, $2.08 for 100GB storage. Usage bills per minute, SQL storage cheaper, noSQL DB pricing more complex and potentially expensive, possible discount for running linux.
+DB style | Supports 2 DB nativity, extensive support and features for SQL, only 2 noSQL engines, can run MongoDB but initially more complicated.
+Storage type | Supports restAPI, batch imports, has blob storage units 1TB in size.
+Compute instances | Supports 9 types of VMs, 52 instance types with 2843 disk images but only 2 Ubuntu 16.04 instances.
+Security | Achieves same security standard as AWS, has a security development life cycle, exposing security at every step, builds on OSA SQL security knowledge. Does not allow controlled access at the file level only folder
+UI / Usability | Good UI for developers, good for those that do not prefer the console.
+Migration | Provides tool and a road map for easy migration and optimization. https://www.youtube.com/watch?v=ZybZrdpWaKY&feature=youtu.be
+Deployment | Easy deployment, additional deployment support for windows technologies (can easily push for production using powershell or Visual studios), requires less involvement for DevOps, good for continuous deployment.
+
+
 
 

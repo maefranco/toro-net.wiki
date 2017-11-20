@@ -79,5 +79,41 @@ Deployment | Seems a bit complicated, according to cloud.google.com, there are f
 Usability | Easy to use; allows high-traffic web applications development without managing high-traffic infrastructure
 Migration | An app can be migrated from one cloud to another but with limitation but there is not much information available on that
 
+#### Heroku
+
+Metric | Notes
+--- | ---
+Support | Heroku provides several support channels, typically response back within 24 hours
+Supported platforms | Runs environments for Ruby, Python, PHP, Clojure, Go, Java, Scala, and Node.js apps
+Features | Capacity Provisioning, Database Rollback, Application Rollback, Manual Vertical and Horizontal Scaling, App Health Monitoring, Full GitHub Integration
+Value | Free dyno contains 512MB RAM,100 MB storage space, professional version is available  from 25$ to 500$ depending upon the dyno type
+DB style | Heroku Postgres is a managed SQL database service provided directly by Heroku and can access a Heroku Postgres database from any language with a PostgreSQL driver.It also provides web dashboard to share queries
+Storage | Different dyno sizes offer different amounts of maximum RAM and can provide up to 14GB
+UI / Usability | Heroku is way simpler to use as it is equipped with a ready runtime environment and application servers, seamless integration with various development instruments, redundant servers. Moreover it’s easy to add other services through add-ons
+Migration | Will be difficult to move from PostgreSQL, setting up SSL can be trivial
+Deployment | Deploy your app by simply Pushing your code into git repo provided by Heroku and its easy, requires no involvement for DevOps
+
+#### IBM Cloud
+
+Metric | Notes
+--- | ---
+Support | IBM offers a ticketing system with 24 hour responsiveness. It provides a developers forum
+Programming languages | Java, Node.js, Go, PHP, Python, Ruby on Rails, Swift
+Features | Continuous delivery, Alerts and notifications, Application performance monitoring, Auto scaling
+DB | We can choose the storage option. It ranges from RDBMS to NoSql. IBM cloud provides security, backups, database logs and auto scaling in regards to database
+Value | The free version for the public has no time limit, offers a 256 MB of Cloud Foundry memory. Offers a pay as you go service. IBM cloud offers an academic initiative option for students. This plan is for 6 months and is free
+Storage | Can scale as per our demand. It is easy to manage and is flexible. Provides object, block and file storage services
+Security | Allows us to have complete control over our firewall settings and other security features. Provides an on-demand security service
+Migration | Can migrate quickly via a CLI. It is free of cost
+UI / Usability | Easy to use
+Deployment | Easy and fast deployment
+
+
+
+
+
+
+
+
 
 

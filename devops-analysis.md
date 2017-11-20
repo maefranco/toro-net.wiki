@@ -36,6 +36,7 @@ UI / Usability | Really good and simple console
 Deployment | Can use the automated deployment, or roll your own
 
 #### Azure
+
 Metric | Notes
 --- | ---
 Support | 33,378 stackoverflow questions, 1 conference per year, 100 webinars and podcast per year, holds 9% of the cloud computing market.
@@ -50,6 +51,16 @@ UI / Usability | Good UI for developers, good for those that do not prefer the c
 Migration | Provides tool and a road map for easy migration and optimization. https://www.youtube.com/watch?v=ZybZrdpWaKY&feature=youtu.be
 Deployment | Easy deployment, additional deployment support for windows technologies (can easily push for production using powershell or Visual studios), requires less involvement for DevOps, good for continuous deployment.
 
+#### DigitalOcean
+
+Metric | Notes
+--- | ---
+Support | In DigitalOcean site: 18,114 questions and 1761 tutorials; 72 meetup groups with 32,014 members; 2 upcoming meetups this month worldwide;Not much support outside DigitalOcean site: only about 2532 search results on stackoverflow.com
+Features | All-SSD cloud; uses standard HTTP requests and OAuth for authentication; 8 datacenter locations worldwide(2 US, 1 Canada, 3 Europe, 1 India, 1 Singapore); marketplace is limited but offers features such as MEAN deployment, machine learning, wordpress, LAMP
+Uptime | 99.99% Uptime SLA
+Value | $5/mo ($0.007/hr) for 512MB memory, 1 vCPU, 20GB SSD disk, 1TB transfer
+DB style | Can use MongoDB, MySQL
+Storage type | SSD-based; Increase storage from 1GB - 16TB
 
 
 
